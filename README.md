@@ -1,5 +1,7 @@
 # Thời khóa 84 ngày cùng Chú Đại Bi
 
+Trang web: https://nguyenminhtri3425.github.io/thoi-khoa-kinh-ke/
+
 Web tĩnh (Vite + React + TypeScript), không backend, không tài khoản, không theo dõi.
 Đặc tả đầy đủ: [`SPEC.md`](SPEC.md).
 
@@ -65,3 +67,13 @@ trả `index.html` cho mọi đường dẫn:
    Sửa Sheet rồi tải lại trang là có hiệu lực (trễ tối đa 1 phút).
 
 Mỗi lần sửa code: build lại, dán lại `index.html`, rồi Triển khai → Quản lý triển khai → sửa → Phiên bản mới.
+
+## Đăng trang bằng GitHub Pages
+
+Mỗi lần đẩy code lên nhánh `main`, workflow `.github/workflows/pages.yml` build và đăng trang.
+Lần đầu cần bật: Settings → Pages → Source: **GitHub Actions**.
+Muốn hiện email liên hệ: Settings → Secrets and variables → Actions → Variables → thêm `CONTACT_EMAIL`.
+
+## Giấy phép
+
+Mã nguồn: MIT (`LICENSE`). Nội dung giải nghĩa: CC BY-NC 4.0. Tranh, ảnh, nhạc: xem `LICENSE-NOI-DUNG.md`.
