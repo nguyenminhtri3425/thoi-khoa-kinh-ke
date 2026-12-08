@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { CONTACT_EMAIL, CONTENT_REVIEWED } from '../config';
+import { CONTACT_EMAIL, CONTENT_REVIEWED, FEEDBACK_URL } from '../config';
 
 export function ContentReviewNotice() {
   if (CONTENT_REVIEWED) return null;
@@ -7,7 +7,12 @@ export function ContentReviewNotice() {
 }
 
 export function ContactEmail() {
-  if (!CONTACT_EMAIL) return <span>[EMAIL LIÊN HỆ]</span>;
+  if (!CONTACT_EMAIL)
+    return (
+      <a href={FEEDBACK_URL} target="_blank" rel="noreferrer">
+        trang Góp ý (GitHub)
+      </a>
+    );
   return <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
 }
 

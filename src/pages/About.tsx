@@ -15,18 +15,18 @@ export default function About() {
         </p>
       </div>
 
+      {AUTHOR.name && (
       <section className="panel author-card" aria-labelledby="h-tac-gia">
         <div className="author-avatar" aria-hidden="true">
-          {AUTHOR.name ? AUTHOR.name.trim().split(/\s+/).pop()!.charAt(0).toUpperCase() : '?'}
+          {AUTHOR.name.trim().split(/\s+/).pop()!.charAt(0).toUpperCase()}
         </div>
         <div className="stack-sm">
           <p className="eyebrow">Người thực hiện</p>
           <h2 id="h-tac-gia" className="h3">
-            {AUTHOR.name || '[Tên của bạn]'}
+            {AUTHOR.name}
           </h2>
           <p className="muted">
-            {AUTHOR.intro ||
-              '[Một hai câu giới thiệu: bạn là ai, vì sao làm thời khóa này. Điền trong src/config.ts, mục AUTHOR.]'}
+            {AUTHOR.intro}
           </p>
           <p className="small">
             Liên hệ: <ContactEmail />
@@ -41,6 +41,7 @@ export default function About() {
           </p>
         </div>
       </section>
+      )}
 
       <section className="panel stack-sm" aria-labelledby="h-cach">
         <h2 id="h-cach" className="h3">

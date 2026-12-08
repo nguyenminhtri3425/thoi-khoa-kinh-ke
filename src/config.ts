@@ -10,6 +10,9 @@ export function setContactEmail(email: string): void {
   CONTACT_EMAIL = email.trim();
 }
 
+/** Chỗ nhận góp ý khi chưa có email: mục Issues của repo GitHub. */
+export const FEEDBACK_URL = 'https://github.com/nguyenminhtri3425/thoi-khoa-kinh-ke/issues';
+
 export const SITE_NAME = '84 ngày cùng Chú Đại Bi';
 export const STORAGE_KEY = 'thoikhoa84:v1';
 
