@@ -3,7 +3,8 @@ import { Link } from 'react-router-dom';
 import Beads from '../components/Beads';
 import ImageFrame from '../components/ImageFrame';
 import { ContentReviewNotice, Disclaimer, GoDeeper } from '../components/Notices';
-import { LINES, STAGES, TOTAL, getLine, pad2, stageLabel, stageOfLine } from '../data';
+import { getLine, pad2, stageLabel, stageOfLine } from '../data';
+import { useCourse } from '../data/course';
 import { isHidden } from '../lib/hidden';
 import { clearProgress, storageAvailable, todayLine, useProgress } from '../lib/progress';
 import nenMobile from '../assets/nen/chanh-dien-mobile.webp';
@@ -14,14 +15,16 @@ const STEPS = ['Gặp', 'Hiểu', 'Tụng', 'Nhớ', 'Hồi hướng'];
 
 
 export default function Home() {
+  const c = useCourse();
+  const { total: TOTAL, lines: LINES, stages: STAGES, base, grid, cover } = c;
   const { learned } = useProgress();
   const learnedSet = new Set(learned);
-  const today = todayLine(learned);
+  const today = todayLine(c, learned);
   const [picked, setPicked] = useState<number | null>(null);
   const [confirmClear, setConfirmClear] = useState(false);
   const cur = picked ?? today ?? 1;
-  const line = getLine(cur)!;
-  const hidden = isHidden(cur);
+  const line = getLine(c, cur)!;
+  const hidden = isHidden(c, cur);
   const heroRef = useRef<HTMLElement>(null);
   const canSave = storageAvailable();
 
@@ -33,7 +36,7 @@ export default function Home() {
   }
 
   function onClear() {
-    clearProgress();
+    clearProgress(c);
     setPicked(null);
     setConfirmClear(false);
   }
@@ -53,24 +56,21 @@ export default function Home() {
         </picture>
         <div className="cover-inner">
           <div className="cover-text">
-            <p className="eyebrow">Mỗi ngày một câu · một hình tướng</p>
-            <h1 id="h-cover">Hiểu từng câu, thuộc cả bài Chú Đại Bi</h1>
-            <p className="lead">
-              Năm đến mười phút mỗi ngày: gặp một hình tướng, hiểu nghĩa một câu chú, tụng theo, ôn lại, rồi hồi hướng
-              một việc lành. Không chấm đúng sai, không xếp hạng, bỏ một ngày cũng không sao.
-            </p>
+            <p className="eyebrow">{cover.eyebrow}</p>
+            <h1 id="h-cover">{cover.title}</h1>
+            <p className="lead">{cover.lead}</p>
             <div className="btn-row">
               {today ? (
-                <Link to={`/hoc/${today}`} className="btn btn-primary">
+                <Link to={`${base}/hoc/${today}`} className="btn btn-primary">
                   Bắt đầu câu hôm nay
                 </Link>
               ) : (
-                <Link to="/tung-tron-bai" className="btn btn-primary">
+                <Link to={`${base}/tung-tron-bai`} className="btn btn-primary">
                   Tụng trọn bài
                 </Link>
               )}
-              <Link to="/#84-vi" className="btn btn-outline btn-on-image">
-                Xem cả 84 vị
+              <Link to={`${base}#${grid.id}`} className="btn btn-outline btn-on-image">
+                {grid.button}
               </Link>
             </div>
           </div>
@@ -94,11 +94,14 @@ export default function Home() {
                 <span className="card-num">
                   Câu {cur} / {TOTAL}
                 </span>
-                <span className="small muted">{stageLabel(stageOfLine(cur))}</span>
+                <span className="small muted">{stageLabel(stageOfLine(c, cur))}</span>
               </div>
               <p className="hv-lg">{line.hanViet}</p>
               <p className="muted">
-                Hình tướng: <strong className="ink">{line.hoaThan}</strong>
+                {c.extraLabel}:{' '}
+                <strong className="ink" lang={line.han ? 'zh-Hant' : undefined}>
+                  {c.extraOf(line)}
+                </strong>
               </p>
               <p>{line.meaning}</p>
               <ContentReviewNotice />
@@ -110,10 +113,10 @@ export default function Home() {
                 ))}
               </ol>
               <div className="btn-row">
-                <Link to={`/hoc/${cur}`} className="btn btn-primary btn-sm">
+                <Link to={`${base}/hoc/${cur}`} className="btn btn-primary btn-sm">
                   {learnedSet.has(cur) ? 'Học lại câu này' : cur === today ? 'Học câu hôm nay' : 'Học câu này'}
                 </Link>
-                <Link to={`/cau/${cur}`} className="btn btn-outline btn-sm">
+                <Link to={`${base}/cau/${cur}`} className="btn btn-outline btn-sm">
                   Tìm hiểu sâu
                 </Link>
               </div>
@@ -133,7 +136,7 @@ export default function Home() {
         <p className="small muted">Mỗi câu học xong thêm một hạt. Bỏ ngày nào, hạt vẫn chờ bạn.</p>
         <div className="btn-row">
           {learned.length === TOTAL && (
-            <Link to="/tung-tron-bai" className="btn btn-outline btn-sm">
+            <Link to={`${base}/tung-tron-bai`} className="btn btn-outline btn-sm">
               Tụng trọn bài
             </Link>
           )}
@@ -163,15 +166,12 @@ export default function Home() {
         )}
       </section>
 
-      <section id="84-vi" aria-labelledby="h-84" className="stack-lg">
+      <section id={grid.id} aria-labelledby="h-84" className="stack-lg">
         <div className="stack-sm">
           <h2 id="h-84" className="h2-lg">
-            84 câu · 84 hình tướng
+            {grid.title}
           </h2>
-          <p className="muted measure">
-            Theo truyền thống tranh "Đại Bi Tâm Đà La Ni xuất tượng", mỗi câu chú gắn với một hình tướng do Quan Âm hóa
-            hiện. Đây là truyền thống minh họa về sau, không có trong kinh gốc. Chọn một thẻ để xem ở trên.
-          </p>
+          <p className="muted measure">{grid.desc}</p>
         </div>
         {STAGES.map((st) => {
           const stageDone = learnedSet.has(st.to);
@@ -183,7 +183,7 @@ export default function Home() {
                   Câu {st.from}–{st.to} · {st.desc}
                 </span>
                 {stageDone && (
-                  <Link to={`/on-chang/${st.id}`} className="stage-link">
+                  <Link to={`${base}/on-chang/${st.id}`} className="stage-link">
                     Ôn cả chặng
                   </Link>
                 )}
@@ -193,7 +193,7 @@ export default function Home() {
                   const done = learnedSet.has(l.n);
                   const isToday = l.n === today;
                   const on = l.n === cur;
-                  const hid = isHidden(l.n);
+                  const hid = isHidden(c, l.n);
                   return (
                     <button
                       key={l.n}
@@ -211,7 +211,9 @@ export default function Home() {
                       ) : (
                         <>
                           <span className="line-card-hv">{l.hanViet}</span>
-                          <span className="line-card-name">{l.hoaThan}</span>
+                          <span className="line-card-name" lang={l.han ? 'zh-Hant' : undefined}>
+                            {c.extraOf(l)}
+                          </span>
                         </>
                       )}
                     </button>

@@ -878,10 +878,12 @@ textarea {
   }
   .nav {
     gap: 0;
-    margin-left: -12px;
+    margin-left: -9px;
+    flex-wrap: nowrap;
   }
   .nav a {
-    padding: 8px 12px;
+    padding: 8px 9px;
+    white-space: nowrap;
   }
   .hero-text h1 {
     font-size: 36px;
@@ -1183,3 +1185,57 @@ main:focus {
   font-family: var(--serif); font-size: 28px; font-weight: 600;
 }
 @media (max-width: 480px) { .author-card { gap: 14px; } .author-avatar { width: 52px; height: 52px; font-size: 23px; } }
+
+/* Trang chọn bài: vòng chữ Om */
+.chooser { max-width: 720px; margin: 0 auto; align-items: center; text-align: center; }
+.chooser-head { align-items: center; }
+.dial-wrap { position: relative; width: min(300px, 72vw); aspect-ratio: 1; margin: 8px auto 0; }
+.dial {
+  position: absolute; inset: 14%; border-radius: 50%;
+  border: 1px solid var(--gold);
+  background: radial-gradient(circle at 50% 45%, var(--surface) 0%, var(--surface-3) 70%, var(--surface-2) 100%);
+  box-shadow: 0 0 0 10px rgba(176, 129, 47, 0.08), 0 14px 40px rgba(64, 40, 16, 0.18);
+  color: var(--primary, #8a3b24); cursor: grab; touch-action: none; padding: 0;
+  display: grid; place-items: center;
+}
+.dial.dragging { cursor: grabbing; }
+.dial:focus-visible { outline: 3px solid var(--gold); outline-offset: 6px; }
+.dial-om { display: block; width: 62%; transition: transform 1.1s cubic-bezier(0.22, 0.9, 0.3, 1); }
+.dial.dragging .dial-om { transition: none; }
+.dial-om svg { display: block; width: 100%; height: auto; }
+.dial-marks { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; border-radius: 50%; border: 1px dashed var(--line-strong); }
+.dial-marks li {
+  position: absolute; left: 50%; top: 50%; width: 0; height: 0;
+  transform: rotate(calc((var(--i) - (var(--n) - 1) / 2) * 50deg)) translateY(calc(min(300px, 72vw) / -2));
+}
+.dial-marks span {
+  position: absolute; left: -17px; top: -17px; width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center; font-family: var(--serif); font-weight: 600;
+  background: var(--surface); border: 1px solid var(--line-strong); color: var(--muted);
+  transform: rotate(calc((var(--i) - (var(--n) - 1) / 2) * -50deg));
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.dial-marks li.on span { background: var(--gold); border-color: var(--gold); color: #fff; }
+.chooser-pick { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chooser-card {
+  width: 100%; text-align: left; display: flex; gap: 20px; align-items: flex-start;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: 24px;
+  animation: chooser-in 0.5s ease both;
+}
+.chooser-num { margin: 0; font-family: var(--serif); font-size: 64px; line-height: 1; color: var(--gold); font-weight: 600; }
+@keyframes chooser-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 520px) { .chooser-card { flex-direction: column; gap: 6px; padding: 18px; } .chooser-num { font-size: 44px; } }
+@media (prefers-reduced-motion: reduce) { .dial-om { transition: none; } .chooser-card { animation: none; } }
+.brand-row { display: flex; align-items: center; gap: 10px; margin-right: auto; }
+.nav-switch {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  border: 1px solid var(--line-strong); color: var(--primary); background: var(--surface);
+}
+.nav-switch:hover { border-color: var(--gold); }
+.nav-switch svg { width: 20px; height: 20px; }
+
+/* Tâm Kinh: khung chữ Hán */
+.han-frame { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-style: solid; background: radial-gradient(circle at 50% 40%, var(--surface) 0%, var(--surface-3) 100%); position: relative; padding: 24px; }
+.han-text { font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', 'MingLiU', serif; font-size: clamp(30px, 7vw, 56px); line-height: 1.5; color: var(--ink); text-align: center; letter-spacing: 0.08em; }
+.han-frame figcaption { position: static; background: none; color: var(--muted); padding: 0; font-size: 13px; }
+.han-inline { font-family: 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; font-size: 20px; letter-spacing: 0.05em; }

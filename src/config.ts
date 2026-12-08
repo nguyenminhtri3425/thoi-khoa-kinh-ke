@@ -13,8 +13,7 @@ export function setContactEmail(email: string): void {
 /** Chỗ nhận góp ý khi chưa có email: mục Issues của repo GitHub. */
 export const FEEDBACK_URL = 'https://github.com/nguyenminhtri3425/thoi-khoa-kinh-ke/issues';
 
-export const SITE_NAME = '84 ngày cùng Chú Đại Bi';
-export const STORAGE_KEY = 'thoikhoa84:v1';
+export const SITE_NAME = 'Thời khóa kinh kệ';
 
 /**
  * Thẻ "Người thực hiện" ở trang Giới thiệu. Điền thông tin của bạn; để trống `name` thì thẻ hiện chỗ trống để nhắc.

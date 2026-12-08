@@ -4,7 +4,8 @@ import ImageFrame from '../components/ImageFrame';
 import { ContentReviewNotice } from '../components/Notices';
 import ReviewExercise from '../components/ReviewExercise';
 import ShareButton from '../components/ShareButton';
-import { TOTAL, getLine, isStageEnd, stageLabel, stageOfLine, type Line } from '../data';
+import { getLine, isStageEnd, stageLabel, stageOfLine, type Line } from '../data';
+import { useCourse } from '../data/course';
 import { isHidden } from '../lib/hidden';
 import { markLearned, todayLine, useProgress } from '../lib/progress';
 import { buildReview, dayOfYear, kindForDate } from '../lib/review';
@@ -53,8 +54,10 @@ function AudioButton({ src }: { src: string }) {
 
 export default function Learn() {
   const { n: nParam } = useParams();
+  const c = useCourse();
+  const { total: TOTAL, base } = c;
   const n = Number(nParam);
-  const line = Number.isInteger(n) ? getLine(n) : undefined;
+  const line = Number.isInteger(n) ? getLine(c, n) : undefined;
   const [params, setParams] = useSearchParams();
   const step = Math.min(5, Math.max(1, Number(params.get('buoc')) || 1));
   const { learned } = useProgress();
@@ -79,27 +82,27 @@ export default function Learn() {
   // Bài ôn: chỉ dùng các câu đã học, cộng câu vừa học hôm nay (để ngày đầu vẫn có bài).
   const review = useMemo(() => {
     if (!line) return null;
-    const ns = [...new Set([...learned, line.n])].filter((x) => !isHidden(x)).sort((a, b) => a - b);
-    const pool = ns.map((x) => getLine(x)).filter((l): l is Line => !!l);
-    return buildReview(pool, kindForDate(), dayOfYear() * 100 + line.n);
+    const ns = [...new Set([...learned, line.n])].filter((x) => !isHidden(c, x)).sort((a, b) => a - b);
+    const pool = ns.map((x) => getLine(c, x)).filter((l): l is Line => !!l);
+    return buildReview(pool, kindForDate(), dayOfYear() * 100 + line.n, c.lines);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [line?.n]);
+  }, [line?.n, c.id]);
 
   if (!line) return <NotFound />;
 
-  if (isHidden(line.n)) {
-    const next = todayLine(learned);
+  if (isHidden(c, line.n)) {
+    const next = todayLine(c, learned);
     return (
       <div className="narrow stack">
         <h1 className="h2-lg">Câu {line.n} đang tạm ẩn</h1>
         <p className="muted">Câu này đang được xem lại nội dung. Xin bạn quay lại sau.</p>
         <div className="btn-row">
           {next && next !== line.n && (
-            <Link to={`/hoc/${next}`} className="btn btn-primary">
+            <Link to={`${base}/hoc/${next}`} className="btn btn-primary">
               Sang câu {next}
             </Link>
           )}
-          <Link to="/" className="btn btn-outline">
+          <Link to={base} className="btn btn-outline">
             Về trang chủ
           </Link>
         </div>
@@ -107,22 +110,22 @@ export default function Learn() {
     );
   }
 
-  const stage = stageOfLine(line.n);
+  const stage = stageOfLine(c, line.n);
   const go = (s: number) => setParams(s === 1 ? {} : { buoc: String(s) }, { replace: true });
   const recite = [...new Set([...learned, line.n])]
-    .filter((x) => !isHidden(x))
+    .filter((x) => !isHidden(c, x))
     .sort((a, b) => a - b)
-    .map((x) => getLine(x)!);
+    .map((x) => getLine(c, x)!);
 
   function finish() {
     const text = choice === '__own' ? own : choice;
-    markLearned(line!.n, text);
+    markLearned(c, line!.n, text);
     setFinished(true);
   }
 
   if (finished) {
     const allDone = new Set(learned).size >= TOTAL;
-    const nextN = todayLine(learned);
+    const nextN = todayLine(c, learned);
     return (
       <div className="narrow stack-lg">
         <div className="stack-sm">
@@ -139,23 +142,23 @@ export default function Learn() {
           <p className="muted">{line.meaning}</p>
         </div>
         <div className="btn-row">
-          {isStageEnd(line.n) && (
-            <Link to={`/on-chang/${stage.id}`} className="btn btn-primary">
+          {isStageEnd(c, line.n) && (
+            <Link to={`${base}/on-chang/${stage.id}`} className="btn btn-primary">
               Ôn cả chặng {stage.id}
             </Link>
           )}
           {allDone && (
-            <Link to="/tung-tron-bai" className="btn btn-primary">
+            <Link to={`${base}/tung-tron-bai`} className="btn btn-primary">
               Tụng trọn bài
             </Link>
           )}
           <ShareButton line={line} />
-          {nextN && !isStageEnd(line.n) && (
-            <Link to={`/hoc/${nextN}`} className="btn btn-ghost">
+          {nextN && !isStageEnd(c, line.n) && (
+            <Link to={`${base}/hoc/${nextN}`} className="btn btn-ghost">
               Xem trước câu {nextN}
             </Link>
           )}
-          <Link to="/" className="btn btn-ghost">
+          <Link to={base} className="btn btn-ghost">
             Về trang chủ
           </Link>
         </div>
@@ -198,10 +201,18 @@ export default function Learn() {
         {step === 1 && (
           <>
             <ImageFrame line={line} />
-            <p className="lead">
-              Hôm nay bạn gặp hình tướng <strong className="ink">{line.hoaThan}</strong>, gắn với câu {line.n} trong
-              chặng "{stage.name}". Hãy dừng lại vài hơi thở, nhìn hình tướng với tâm nhẹ nhàng.
-            </p>
+            {line.han ? (
+              <p className="lead">
+                Hôm nay bạn gặp câu {line.n} trong chặng "{stage.name}", đọc là{' '}
+                <strong className="ink">{line.hanViet}</strong>. Hãy dừng lại vài hơi thở, nhìn từng chữ Hán với tâm
+                nhẹ nhàng.
+              </p>
+            ) : (
+              <p className="lead">
+                Hôm nay bạn gặp hình tướng <strong className="ink">{line.hoaThan}</strong>, gắn với câu {line.n} trong
+                chặng "{stage.name}". Hãy dừng lại vài hơi thở, nhìn hình tướng với tâm nhẹ nhàng.
+              </p>
+            )}
           </>
         )}
 
@@ -212,8 +223,16 @@ export default function Learn() {
                 <dt>Âm Hán Việt</dt>
                 <dd className="hv-lg">{line.hanViet}</dd>
               </div>
+              {line.han && (
+                <div>
+                  <dt>Chữ Hán</dt>
+                  <dd lang="zh-Hant" className="han-inline">
+                    {line.han}
+                  </dd>
+                </div>
+              )}
               <div>
-                <dt>Phạn ngữ (bản phục dựng)</dt>
+                <dt>{c.sanskritLabel}</dt>
                 <dd lang="sa" className="sanskrit">
                   {line.sanskrit}
                 </dd>
@@ -225,10 +244,10 @@ export default function Learn() {
             </dl>
             <ContentReviewNotice />
             <p className="small muted">
-              Thần chú theo truyền thống giữ nguyên âm. Phần nghĩa giúp bạn hiểu để tụng với tâm chuyên chú.
+              {c.reciteNote}
             </p>
             <div>
-              <Link to={`/cau/${line.n}`} className="btn btn-outline btn-sm">
+              <Link to={`${base}/cau/${line.n}`} className="btn btn-outline btn-sm">
                 Tìm hiểu sâu
               </Link>
             </div>
@@ -289,7 +308,7 @@ export default function Learn() {
             Quay lại
           </button>
         ) : (
-          <Link to="/" className="btn btn-ghost">
+          <Link to={base} className="btn btn-ghost">
             Về trang chủ
           </Link>
         )}

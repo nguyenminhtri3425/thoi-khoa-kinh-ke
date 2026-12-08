@@ -1,5 +1,4 @@
-import { SITE_NAME } from '../config';
-import { stageOfLine, type Line } from '../data';
+import { stageOfLine, type Course, type Line } from '../data';
 
 const W = 1080;
 const H = 1350;
@@ -64,7 +63,7 @@ async function ensureFonts() {
   }
 }
 
-export async function makeShareCard(line: Line): Promise<Blob> {
+export async function makeShareCard(line: Line, c: Course): Promise<Blob> {
   await ensureFonts();
   const canvas = document.createElement('canvas');
   canvas.width = W;
@@ -98,10 +97,10 @@ export async function makeShareCard(line: Line): Promise<Blob> {
 
   ctx.fillStyle = C.primary;
   ctx.font = `600 40px ${SERIF}`;
-  ctx.fillText('Chú Đại Bi', W / 2, 340);
+  ctx.fillText(c.name, W / 2, 340);
   ctx.fillStyle = C.muted;
   ctx.font = `500 28px ${SANS}`;
-  ctx.fillText(`Câu ${line.n} / 84 · ${stageOfLine(line.n).name}`, W / 2, 388);
+  ctx.fillText(`Câu ${line.n} / ${c.total} · ${stageOfLine(c, line.n).name}`, W / 2, 388);
 
   // Âm Hán Việt
   ctx.fillStyle = C.ink;
@@ -141,7 +140,7 @@ export async function makeShareCard(line: Line): Promise<Blob> {
   // Chân thiệp
   ctx.fillStyle = C.ink;
   ctx.font = `600 40px ${SERIF}`;
-  ctx.fillText(SITE_NAME, W / 2, H - m - 130);
+  ctx.fillText(c.siteName, W / 2, H - m - 130);
   ctx.fillStyle = C.muted;
   ctx.font = `400 26px ${SANS}`;
   ctx.fillText('Miễn phí · không quảng cáo', W / 2, H - m - 80);
@@ -151,18 +150,18 @@ export async function makeShareCard(line: Line): Promise<Blob> {
   );
 }
 
-export function shareFilename(line: Line): string {
-  return `dai-bi-cau-${String(line.n).padStart(2, '0')}.png`;
+export function shareFilename(line: Line, c: Course): string {
+  return `${c.id}-cau-${String(line.n).padStart(2, '0')}.png`;
 }
 
 /**
  * Chia sẻ bằng Web Share API nếu có. Nếu không, trả ảnh về để giao diện hiện bản xem trước
  * kèm nút tải (trình duyệt trong ứng dụng thường chặn tải tự động).
  */
-export async function shareCard(line: Line): Promise<{ status: 'shared' | 'cancelled' | 'preview'; blob: Blob }> {
-  const blob = await makeShareCard(line);
-  const file = new File([blob], shareFilename(line), { type: 'image/png' });
-  const data: ShareData = { files: [file], title: SITE_NAME, text: `Chú Đại Bi, câu ${line.n}: ${line.hanViet}. ${line.meaning}` };
+export async function shareCard(line: Line, c: Course): Promise<{ status: 'shared' | 'cancelled' | 'preview'; blob: Blob }> {
+  const blob = await makeShareCard(line, c);
+  const file = new File([blob], shareFilename(line, c), { type: 'image/png' });
+  const data: ShareData = { files: [file], title: c.siteName, text: `${c.name}, câu ${line.n}: ${line.hanViet}. ${line.meaning}` };
   try {
     if (typeof navigator.canShare === 'function' && navigator.canShare(data)) {
       await navigator.share(data);

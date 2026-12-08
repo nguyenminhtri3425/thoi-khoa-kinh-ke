@@ -1,4 +1,4 @@
-import { LINES, type Line } from '../data';
+import type { Line } from '../data';
 
 export type ReviewKind = 'fill' | 'order' | 'match' | 'next';
 export const KIND_ORDER: ReviewKind[] = ['fill', 'order', 'match', 'next'];
@@ -70,7 +70,7 @@ function uniqueBy<T>(arr: T[], key: (x: T) => string): T[] {
   });
 }
 
-function buildFill(pool: Line[], rng: Rng): ReviewItem | null {
+function buildFill(pool: Line[], rng: Rng, all: Line[]): ReviewItem | null {
   const cands = pool.filter((l) => wordsOf(l).length >= 2);
   if (!cands.length) return null;
   const line = pick(cands, rng);
@@ -79,7 +79,7 @@ function buildFill(pool: Line[], rng: Rng): ReviewItem | null {
   const answer = words[blank];
   const inLine = new Set(words.map(norm));
   const fromPool = uniqueBy(pool.flatMap(wordsOf), norm).filter((w) => !inLine.has(norm(w)));
-  const fromAll = uniqueBy(LINES.flatMap(wordsOf), norm).filter((w) => !inLine.has(norm(w)));
+  const fromAll = uniqueBy(all.flatMap(wordsOf), norm).filter((w) => !inLine.has(norm(w)));
   const distractors = uniqueBy([...shuffle(fromPool, rng), ...shuffle(fromAll, rng)], norm).slice(0, 2);
   if (distractors.length < 2) return null;
   return { kind: 'fill', line, words, blank, answer, options: shuffle([answer, ...distractors], rng) };
@@ -129,7 +129,7 @@ function buildNext(pool: Line[], rng: Rng): ReviewItem | null {
   return { kind: 'next', prompt, answer, options: shuffle([answer, ...others], rng) };
 }
 
-const BUILDERS: Record<ReviewKind, (pool: Line[], rng: Rng) => ReviewItem | null> = {
+const BUILDERS: Record<ReviewKind, (pool: Line[], rng: Rng, all: Line[]) => ReviewItem | null> = {
   fill: buildFill,
   order: buildOrder,
   match: buildMatch,
@@ -140,11 +140,11 @@ const BUILDERS: Record<ReviewKind, (pool: Line[], rng: Rng) => ReviewItem | null
  * Tạo một bài ôn từ các câu trong `pool` (chỉ các câu đã học).
  * Nếu kiểu được chọn chưa làm được với số câu hiện có, thử lần lượt các kiểu sau.
  */
-export function buildReview(pool: Line[], preferred: ReviewKind, seed: number): ReviewItem {
+export function buildReview(pool: Line[], preferred: ReviewKind, seed: number, all: Line[] = pool): ReviewItem {
   const rng = mulberry32(seed);
   const start = KIND_ORDER.indexOf(preferred);
   for (let i = 0; i < KIND_ORDER.length; i++) {
-    const item = BUILDERS[KIND_ORDER[(start + i) % KIND_ORDER.length]](pool, rng);
+    const item = BUILDERS[KIND_ORDER[(start + i) % KIND_ORDER.length]](pool, rng, all);
     if (item) return item;
   }
   return { kind: 'none', line: pool[pool.length - 1] ?? null };

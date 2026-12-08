@@ -25,6 +25,22 @@ data.lines.forEach((l, i) => {
 const ranges = data.stages.map((s) => `${s.from}-${s.to}`).join(',');
 if (ranges !== '1-17,18-51,52-75,76-84') fail(`Khoảng chặng không đúng đặc tả: ${ranges}`);
 
+// Tâm Kinh: 38 câu, chặng liền nhau từ 1 đến hết.
+const tk = JSON.parse(readFileSync(join(root, 'src/data/tam-kinh.json'), 'utf8'));
+tk.lines.forEach((l, i) => {
+  if (l.n !== i + 1) fail(`Tâm Kinh: câu thứ ${i + 1} có n = ${l.n}`);
+  for (const k of ['hanViet', 'han', 'sanskrit', 'meaning']) {
+    if (typeof l[k] !== 'string' || !l[k].trim()) fail(`Tâm Kinh: câu ${l.n} thiếu ${k}`);
+  }
+  const st = tk.stages.find((s) => l.n >= s.from && l.n <= s.to);
+  if (!st || st.id !== l.stage) fail(`Tâm Kinh: câu ${l.n} ghi chặng ${l.stage}, không khớp`);
+});
+tk.stages.forEach((s, i) => {
+  const from = i === 0 ? 1 : tk.stages[i - 1].to + 1;
+  if (s.from !== from) fail(`Tâm Kinh: chặng ${s.id} phải bắt đầu ở câu ${from}`);
+});
+if (tk.stages.at(-1).to !== tk.lines.length) fail('Tâm Kinh: chặng cuối phải kết thúc ở câu cuối');
+
 // 2. Chữ không được dùng
 const L = '\\p{L}';
 const word = (w) => new RegExp(`(^|[^${L}])${w}(?![${L}])`, 'iu');

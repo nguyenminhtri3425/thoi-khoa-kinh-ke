@@ -1,0 +1,435 @@
+{
+  "title": "Bát Nhã Ba La Mật Đa Tâm Kinh – 38 câu",
+  "notes": [
+    "hanViet: bản Hán Việt thông dụng ở chùa Việt, theo bản dịch chữ Hán của ngài Huyền Trang (năm 649).",
+    "han: chữ Hán theo bản Huyền Trang (Đại Chánh tạng số 251).",
+    "sanskrit: bản Phạn ngắn (theo E. Conze), sắp theo từng câu Hán cho dễ đối chiếu; hai bản không khớp từng chữ.",
+    "meaning: lời giải nghĩa của thời khóa, chỉ để học hiểu; cần một vị thầy chứng minh trước khi ra mắt."
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "name": "Mở kinh",
+      "from": 1,
+      "to": 5,
+      "desc": "Quán Tự Tại soi thấy năm uẩn đều không"
+    },
+    {
+      "id": 2,
+      "name": "Sắc và không",
+      "from": 6,
+      "to": 10,
+      "desc": "Sắc chẳng khác không, không chẳng khác sắc"
+    },
+    {
+      "id": 3,
+      "name": "Tướng không",
+      "from": 11,
+      "to": 14,
+      "desc": "Các pháp không sinh, không diệt"
+    },
+    {
+      "id": 4,
+      "name": "Không gì để nắm",
+      "from": 15,
+      "to": 23,
+      "desc": "Trong cái không, không có gì để bám giữ"
+    },
+    {
+      "id": 5,
+      "name": "Tâm không ngại",
+      "from": 24,
+      "to": 31,
+      "desc": "Không còn sợ hãi, đến Niết Bàn"
+    },
+    {
+      "id": 6,
+      "name": "Thần chú",
+      "from": 32,
+      "to": 38,
+      "desc": "Chú Bát Nhã: đi qua bờ bên kia"
+    }
+  ],
+  "lines": [
+    {
+      "n": 1,
+      "stage": 1,
+      "hanViet": "Ma Ha Bát Nhã Ba La Mật Đa Tâm Kinh",
+      "han": "摩訶般若波羅蜜多心經",
+      "sanskrit": "mahā-prajñāpāramitā-hṛdaya-sūtra",
+      "meaning": "Kinh cốt tủy về trí tuệ lớn đưa qua bờ bên kia",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 2,
+      "stage": 1,
+      "hanViet": "Quán Tự Tại Bồ Tát",
+      "han": "觀自在菩薩",
+      "sanskrit": "āryāvalokiteśvaro bodhisattvo",
+      "meaning": "Bồ Tát Quán Tự Tại (Quán Thế Âm)",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 3,
+      "stage": 1,
+      "hanViet": "hành thâm Bát Nhã Ba La Mật Đa thời",
+      "han": "行深般若波羅蜜多時",
+      "sanskrit": "gambhīrāyāṃ prajñāpāramitāyāṃ caryāṃ caramāṇo",
+      "meaning": "khi thực hành sâu xa trí tuệ đưa qua bờ bên kia",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 4,
+      "stage": 1,
+      "hanViet": "chiếu kiến ngũ uẩn giai không",
+      "han": "照見五蘊皆空",
+      "sanskrit": "vyavalokayati sma pañca skandhās tāṃś ca svabhāva-śūnyān paśyati sma",
+      "meaning": "soi thấy năm uẩn đều không có tự tính",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 5,
+      "stage": 1,
+      "hanViet": "độ nhất thiết khổ ách",
+      "han": "度一切苦厄",
+      "sanskrit": "(câu này có trong bản Hán, không có trong bản Phạn)",
+      "meaning": "vượt qua mọi khổ đau, ách nạn",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 6,
+      "stage": 2,
+      "hanViet": "Xá Lợi Tử! Sắc bất dị không",
+      "han": "舍利子，色不異空",
+      "sanskrit": "iha śāriputra rūpān na pṛthak śūnyatā",
+      "meaning": "Này Xá Lợi Phất! Sắc chẳng khác không",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 7,
+      "stage": 2,
+      "hanViet": "không bất dị sắc",
+      "han": "空不異色",
+      "sanskrit": "śūnyatāyā na pṛthag rūpam",
+      "meaning": "không chẳng khác sắc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 8,
+      "stage": 2,
+      "hanViet": "sắc tức thị không",
+      "han": "色即是空",
+      "sanskrit": "yad rūpaṃ sā śūnyatā",
+      "meaning": "sắc chính là không",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 9,
+      "stage": 2,
+      "hanViet": "không tức thị sắc",
+      "han": "空即是色",
+      "sanskrit": "yā śūnyatā tad rūpam",
+      "meaning": "không chính là sắc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 10,
+      "stage": 2,
+      "hanViet": "thọ tưởng hành thức diệc phục như thị",
+      "han": "受想行識，亦復如是",
+      "sanskrit": "evam eva vedanā-saṃjñā-saṃskāra-vijñānam",
+      "meaning": "thọ, tưởng, hành, thức cũng đều như vậy",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 11,
+      "stage": 3,
+      "hanViet": "Xá Lợi Tử! Thị chư pháp không tướng",
+      "han": "舍利子，是諸法空相",
+      "sanskrit": "iha śāriputra sarva-dharmāḥ śūnyatā-lakṣaṇā",
+      "meaning": "Này Xá Lợi Phất! Tướng của mọi pháp là không",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 12,
+      "stage": 3,
+      "hanViet": "bất sanh bất diệt",
+      "han": "不生不滅",
+      "sanskrit": "anutpannā aniruddhā",
+      "meaning": "không sinh, không diệt",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 13,
+      "stage": 3,
+      "hanViet": "bất cấu bất tịnh",
+      "han": "不垢不淨",
+      "sanskrit": "amalā avimalā",
+      "meaning": "không nhơ, không sạch",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 14,
+      "stage": 3,
+      "hanViet": "bất tăng bất giảm",
+      "han": "不增不減",
+      "sanskrit": "anūnā aparipūrṇāḥ",
+      "meaning": "không thêm, không bớt",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 15,
+      "stage": 4,
+      "hanViet": "Thị cố không trung vô sắc",
+      "han": "是故空中無色",
+      "sanskrit": "tasmāc chāriputra śūnyatāyāṃ na rūpaṃ",
+      "meaning": "Vì vậy trong cái không, không có sắc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 16,
+      "stage": 4,
+      "hanViet": "vô thọ tưởng hành thức",
+      "han": "無受想行識",
+      "sanskrit": "na vedanā na saṃjñā na saṃskārā na vijñānam",
+      "meaning": "không có thọ, tưởng, hành, thức",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 17,
+      "stage": 4,
+      "hanViet": "vô nhãn nhĩ tỷ thiệt thân ý",
+      "han": "無眼耳鼻舌身意",
+      "sanskrit": "na cakṣuḥ-śrotra-ghrāṇa-jihvā-kāya-manāṃsi",
+      "meaning": "không có mắt, tai, mũi, lưỡi, thân, ý",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 18,
+      "stage": 4,
+      "hanViet": "vô sắc thanh hương vị xúc pháp",
+      "han": "無色聲香味觸法",
+      "sanskrit": "na rūpa-śabda-gandha-rasa-spraṣṭavya-dharmāḥ",
+      "meaning": "không có hình sắc, âm thanh, mùi, vị, xúc chạm và đối tượng của ý",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 19,
+      "stage": 4,
+      "hanViet": "vô nhãn giới nãi chí vô ý thức giới",
+      "han": "無眼界，乃至無意識界",
+      "sanskrit": "na cakṣur-dhātur yāvan na manovijñāna-dhātuḥ",
+      "meaning": "không có nhãn giới, cho đến không có ý thức giới",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 20,
+      "stage": 4,
+      "hanViet": "vô vô minh diệc vô vô minh tận",
+      "han": "無無明，亦無無明盡",
+      "sanskrit": "nāvidyā nāvidyā-kṣayo",
+      "meaning": "không có vô minh, cũng không có hết vô minh",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 21,
+      "stage": 4,
+      "hanViet": "nãi chí vô lão tử diệc vô lão tử tận",
+      "han": "乃至無老死，亦無老死盡",
+      "sanskrit": "yāvan na jarāmaraṇaṃ na jarāmaraṇa-kṣayo",
+      "meaning": "cho đến không có già chết, cũng không có hết già chết",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 22,
+      "stage": 4,
+      "hanViet": "vô khổ tập diệt đạo",
+      "han": "無苦集滅道",
+      "sanskrit": "na duḥkha-samudaya-nirodha-mārgā",
+      "meaning": "không có khổ, tập, diệt, đạo",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 23,
+      "stage": 4,
+      "hanViet": "vô trí diệc vô đắc",
+      "han": "無智亦無得",
+      "sanskrit": "na jñānaṃ na prāptiḥ",
+      "meaning": "không có trí, cũng không có chỗ đắc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 24,
+      "stage": 5,
+      "hanViet": "Dĩ vô sở đắc cố",
+      "han": "以無所得故",
+      "sanskrit": "tasmād aprāptitvād",
+      "meaning": "Vì không có gì để đắc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 25,
+      "stage": 5,
+      "hanViet": "Bồ Đề Tát Đỏa y Bát Nhã Ba La Mật Đa cố",
+      "han": "菩提薩埵，依般若波羅蜜多故",
+      "sanskrit": "bodhisattvānāṃ prajñāpāramitām āśritya viharaty",
+      "meaning": "Bồ Tát nương theo trí tuệ Bát Nhã",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 26,
+      "stage": 5,
+      "hanViet": "tâm vô quái ngại",
+      "han": "心無罣礙",
+      "sanskrit": "acittāvaraṇaḥ",
+      "meaning": "nên tâm không vướng mắc, ngăn ngại",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 27,
+      "stage": 5,
+      "hanViet": "vô quái ngại cố, vô hữu khủng bố",
+      "han": "無罣礙故，無有恐怖",
+      "sanskrit": "cittāvaraṇa-nāstitvād atrasto",
+      "meaning": "vì không vướng ngại nên không sợ hãi",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 28,
+      "stage": 5,
+      "hanViet": "viễn ly điên đảo mộng tưởng",
+      "han": "遠離顛倒夢想",
+      "sanskrit": "viparyāsātikrānto",
+      "meaning": "xa lìa mộng tưởng điên đảo",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 29,
+      "stage": 5,
+      "hanViet": "cứu cánh Niết Bàn",
+      "han": "究竟涅槃",
+      "sanskrit": "niṣṭhā-nirvāṇaḥ",
+      "meaning": "đạt tới Niết Bàn rốt ráo",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 30,
+      "stage": 5,
+      "hanViet": "Tam thế chư Phật y Bát Nhã Ba La Mật Đa cố",
+      "han": "三世諸佛，依般若波羅蜜多故",
+      "sanskrit": "tryadhva-vyavasthitāḥ sarva-buddhāḥ prajñāpāramitām āśritya",
+      "meaning": "Chư Phật ba đời nương theo trí tuệ Bát Nhã",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 31,
+      "stage": 5,
+      "hanViet": "đắc A Nậu Đa La Tam Miệu Tam Bồ Đề",
+      "han": "得阿耨多羅三藐三菩提",
+      "sanskrit": "anuttarāṃ samyaksambodhim abhisambuddhāḥ",
+      "meaning": "mà chứng quả giác ngộ cao tột, chân chính, tròn đủ",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 32,
+      "stage": 6,
+      "hanViet": "Cố tri Bát Nhã Ba La Mật Đa",
+      "han": "故知般若波羅蜜多",
+      "sanskrit": "tasmāj jñātavyaṃ prajñāpāramitā",
+      "meaning": "Nên biết trí tuệ Bát Nhã Ba La Mật Đa",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 33,
+      "stage": 6,
+      "hanViet": "thị đại thần chú, thị đại minh chú",
+      "han": "是大神咒，是大明咒",
+      "sanskrit": "mahā-mantro mahā-vidyā-mantro",
+      "meaning": "là thần chú lớn, là minh chú lớn",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 34,
+      "stage": 6,
+      "hanViet": "thị vô thượng chú, thị vô đẳng đẳng chú",
+      "han": "是無上咒，是無等等咒",
+      "sanskrit": "'nuttara-mantro 'samasama-mantraḥ",
+      "meaning": "là chú cao tột, là chú không gì sánh bằng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 35,
+      "stage": 6,
+      "hanViet": "năng trừ nhất thiết khổ, chân thật bất hư",
+      "han": "能除一切苦，真實不虛",
+      "sanskrit": "sarva-duḥkha-praśamanaḥ satyam amithyatvāt",
+      "meaning": "trừ được mọi khổ, chân thật không dối",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 36,
+      "stage": 6,
+      "hanViet": "Cố thuyết Bát Nhã Ba La Mật Đa chú, tức thuyết chú viết",
+      "han": "故說般若波羅蜜多咒，即說咒曰",
+      "sanskrit": "prajñāpāramitāyām ukto mantraḥ, tad yathā",
+      "meaning": "Vì vậy nói chú Bát Nhã Ba La Mật Đa, liền nói chú rằng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 37,
+      "stage": 6,
+      "hanViet": "Yết đế yết đế, ba la yết đế",
+      "han": "揭諦揭諦，波羅揭諦",
+      "sanskrit": "gate gate pāragate",
+      "meaning": "Đi qua, đi qua, đi qua bờ bên kia",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 38,
+      "stage": 6,
+      "hanViet": "ba la tăng yết đế, Bồ Đề tát bà ha",
+      "han": "波羅僧揭諦，菩提薩婆訶",
+      "sanskrit": "pārasaṃgate bodhi svāhā",
+      "meaning": "cùng đi qua hết bờ bên kia, giác ngộ, svāhā",
+      "image": null,
+      "audio": null
+    }
+  ]
+}

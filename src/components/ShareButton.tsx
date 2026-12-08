@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Line } from '../data';
+import { useCourse } from '../data/course';
 import { shareCard, shareFilename } from '../lib/shareCard';
 
 export default function ShareButton({ line, className = 'btn btn-outline' }: { line: Line; className?: string }) {
+  const course = useCourse();
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
   const [url, setUrl] = useState<string | null>(null);
@@ -19,7 +21,7 @@ export default function ShareButton({ line, className = 'btn btn-outline' }: { l
     setBusy(true);
     setMsg('');
     try {
-      const r = await shareCard(line);
+      const r = await shareCard(line, course);
       if (r.status === 'preview') setUrl(URL.createObjectURL(r.blob));
     } catch {
       setMsg('Chưa tạo được thiệp trên trình duyệt này.');
@@ -44,7 +46,7 @@ export default function ShareButton({ line, className = 'btn btn-outline' }: { l
           <img src={url} alt={`Thiệp: ${line.hanViet}. ${line.meaning}`} />
           <p className="small muted">Trên điện thoại, bạn có thể nhấn giữ ảnh để lưu hoặc gửi.</p>
           <div className="btn-row">
-            <a href={url} download={shareFilename(line)} className="btn btn-primary btn-sm">
+            <a href={url} download={shareFilename(line, course)} className="btn btn-primary btn-sm">
               Tải ảnh về
             </a>
             <button type="button" className="btn btn-outline btn-sm" onClick={() => dialogRef.current?.close()}>

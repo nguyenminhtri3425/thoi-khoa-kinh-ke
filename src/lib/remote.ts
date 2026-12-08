@@ -37,7 +37,7 @@ export function loadFromSheet(): Promise<void> {
           if (v.link) AUTHOR.link = v.link;
           if (v.tenLink) AUTHOR.linkLabel = v.tenLink;
           if (v.email) setContactEmail(v.email);
-          if (Array.isArray(v.cauAn)) setHidden(v.cauAn);
+          if (Array.isArray(v.cauAn)) setHidden('dai-bi', v.cauAn);
         }
         done();
       })

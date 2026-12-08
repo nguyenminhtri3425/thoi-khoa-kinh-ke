@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import ReviewExercise from '../components/ReviewExercise';
-import { LINES, getStage, stageLabel } from '../data';
+import { getStage, stageLabel } from '../data';
+import { useCourse } from '../data/course';
 import { isHidden } from '../lib/hidden';
 import { useProgress } from '../lib/progress';
 import { KIND_ORDER, buildReview, dayOfYear, kindForDate } from '../lib/review';
@@ -9,18 +10,19 @@ import NotFound from './NotFound';
 
 export default function StageReview() {
   const { id } = useParams();
-  const stage = getStage(Number(id));
+  const c = useCourse();
+  const stage = getStage(c, Number(id));
   const { learned } = useProgress();
   const [round, setRound] = useState(0);
   const [showMeaning, setShowMeaning] = useState(false);
 
-  const lines = stage ? LINES.filter((l) => l.stage === stage.id && !isHidden(l.n)) : [];
+  const lines = stage ? c.lines.filter((l) => l.stage === stage.id && !isHidden(c, l.n)) : [];
   const learnedSet = new Set(learned);
   const pool = lines.filter((l) => learnedSet.has(l.n));
 
   const item = useMemo(() => {
     const start = KIND_ORDER.indexOf(kindForDate());
-    return buildReview(pool, KIND_ORDER[(start + round) % 4], dayOfYear() * 1000 + round * 7 + (stage?.id ?? 0));
+    return buildReview(pool, KIND_ORDER[(start + round) % 4], dayOfYear() * 1000 + round * 7 + (stage?.id ?? 0), c.lines);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [round, pool.length, stage?.id]);
 
@@ -74,7 +76,7 @@ export default function StageReview() {
       </section>
 
       <div className="btn-row">
-        <Link to="/" className="btn btn-ghost">
+        <Link to={c.base} className="btn btn-ghost">
           Về trang chủ
         </Link>
       </div>

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { LINES, STAGES, TOTAL, stageLabel } from '../data';
+import { stageLabel } from '../data';
+import { useCourse } from '../data/course';
 import { isHidden } from '../lib/hidden';
 import { useProgress } from '../lib/progress';
 import { wordsOf } from '../lib/review';
@@ -15,6 +16,8 @@ function hash(n: number, i: number): number {
 }
 
 export default function FullRecite() {
+  const c = useCourse();
+  const { total: TOTAL, lines: LINES, stages: STAGES } = c;
   const { learned } = useProgress();
   const complete = learned.length >= TOTAL;
   const [preview, setPreview] = useState(false);
@@ -25,13 +28,13 @@ export default function FullRecite() {
     return (
       <div className="narrow stack">
         <p className="eyebrow">Tụng trọn bài</p>
-        <h1 className="h2-lg">Khi học đủ 84 câu</h1>
+        <h1 className="h2-lg">Khi học đủ {TOTAL} câu</h1>
         <p className="muted">
           Bạn đã học {learned.length} / {TOTAL} câu. Khi học đủ, chế độ này giúp bạn tự kiểm tra xem đã thuộc cả bài
           chưa: chữ sẽ ẩn dần 25%, 50% rồi toàn bộ.
         </p>
         <div className="btn-row">
-          <Link to="/" className="btn btn-primary">
+          <Link to={c.base} className="btn btn-primary">
             Về trang chủ
           </Link>
           <button type="button" className="btn btn-outline" onClick={() => setPreview(true)}>
@@ -52,8 +55,8 @@ export default function FullRecite() {
   return (
     <div className="narrow stack-lg">
       <div className="stack-sm">
-        <p className="eyebrow">Tụng trọn bài · 84 câu</p>
-        <h1 className="h2-lg">Chú Đại Bi</h1>
+        <p className="eyebrow">Tụng trọn bài · {TOTAL} câu</p>
+        <h1 className="h2-lg">{c.fullName}</h1>
         <p className="muted">
           Chọn mức ẩn chữ để tự kiểm tra. Bấm vào một câu để hiện lại câu đó.
         </p>
@@ -81,7 +84,7 @@ export default function FullRecite() {
           </h2>
           <ol className="full-list">
             {LINES.filter((l) => l.stage === st.id).map((l) => {
-              if (isHidden(l.n)) {
+              if (isHidden(c, l.n)) {
                 return (
                   <li key={l.n} value={l.n} className="muted">
                     (Câu tạm ẩn)

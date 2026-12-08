@@ -1,17 +1,17 @@
 import { Link } from 'react-router-dom';
 import { ContactEmail, Disclaimer } from '../components/Notices';
 import { AUTHOR } from '../config';
-import { DATA_NOTES } from '../data';
+import { DAI_BI, TAM_KINH } from '../data';
 
 export default function About() {
   return (
     <div className="narrow stack-lg">
       <div className="stack-sm">
         <p className="eyebrow">Giới thiệu</p>
-        <h1 className="h2-lg">Thời khóa 84 ngày cùng Chú Đại Bi</h1>
+        <h1 className="h2-lg">Thời khóa kinh kệ</h1>
         <p className="lead">
-          Mỗi ngày học một câu trong 84 câu Chú Đại Bi, gặp một hình tướng tương ứng, hiểu nghĩa câu đó và dần dần
-          thuộc cả bài. Hiểu trước rồi mới thuộc, tụng với tâm từ bi, và từ đó muốn tìm hiểu kinh điển tường tận hơn.
+          Mỗi ngày học một câu kinh chú: 84 câu Chú Đại Bi (mỗi câu gắn một hình tướng) và 38 câu Bát Nhã Tâm Kinh (mỗi
+          câu kèm chữ Hán). Hiểu nghĩa từng câu rồi dần dần thuộc cả bài. Hiểu trước rồi mới thuộc, tụng với tâm từ bi, và từ đó muốn tìm hiểu kinh điển tường tận hơn.
         </p>
       </div>
 
@@ -83,13 +83,21 @@ export default function About() {
           Về nguồn dữ liệu
         </h2>
         <p className="muted">
-          Nguồn gốc bài chú và phần giải nghĩa từng câu: xem trang <Link to="/ve-chu-dai-bi">Về Chú Đại Bi</Link>.
+          Nguồn gốc và phần giải nghĩa từng câu: xem trang <Link to={DAI_BI.overview.path}>Về Chú Đại Bi</Link> và{' '}
+          <Link to={TAM_KINH.overview.path}>Về Tâm Kinh</Link>.
         </p>
-        <ul className="plain-list">
-          {DATA_NOTES.filter((t) => !t.startsWith('image')).map((t) => (
-            <li key={t}>{t}</li>
-          ))}
-        </ul>
+        {[DAI_BI, TAM_KINH].map((c) => (
+          <div key={c.id} className="stack-sm">
+            <h3 className="h4">{c.fullName}</h3>
+            <ul className="plain-list">
+              {c.notes
+                .filter((t) => !t.startsWith('image'))
+                .map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+            </ul>
+          </div>
+        ))}
         <p className="muted">
           Góp ý, đính chính: <ContactEmail />
         </p>

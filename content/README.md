@@ -1,6 +1,8 @@
 # Nội dung "Tìm hiểu sâu"
 
 - `cau-01.md` … `cau-84.md`: phân tích từng câu (gốc Phạn từng chữ, nghĩa, lời bàn), hiện ở trang `/cau/[n]`.
+- `tam-kinh/cau-01.md` … `tam-kinh/cau-38.md`: phân tích từng câu Tâm Kinh, hiện ở `/tam-kinh/cau/[n]`.
+- `ve-tam-kinh.md`: trang `/tam-kinh/ve-tam-kinh`.
 - `ve-chu-dai-bi.md`: nguồn gốc, bốn phần của bài chú, tổng kết, hiện ở trang `/ve-chu-dai-bi`.
 - Khung "Tìm về gốc" (câu chuyện trong kinh, mười tâm, lời Phẩm Phổ Môn) nằm trong `src/components/Roots.tsx`.
 

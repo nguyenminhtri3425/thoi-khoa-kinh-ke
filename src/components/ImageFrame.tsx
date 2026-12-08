@@ -1,6 +1,17 @@
 import type { Line } from '../data';
 
 export default function ImageFrame({ line }: { line: Line }) {
+  // Tâm Kinh: không có tranh, khung hiện chữ Hán của câu.
+  if (line.han) {
+    return (
+      <figure className="image-frame han-frame">
+        <span lang="zh-Hant" className="han-text">
+          {line.han}
+        </span>
+        <figcaption>Chữ Hán · bản dịch của ngài Huyền Trang</figcaption>
+      </figure>
+    );
+  }
   if (line.image) {
     return (
       <figure className="image-frame has-image">

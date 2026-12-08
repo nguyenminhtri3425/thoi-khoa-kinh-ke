@@ -2,6 +2,14 @@
 
 Trang web: https://nguyenminhtri3425.github.io/thoi-khoa-kinh-ke/
 
+Hai thời khóa, chọn ở trang đầu bằng vòng chữ Om (chạm hoặc xoay một vòng để sang bài kế):
+
+1. **Chú Đại Bi**, 84 câu, mỗi câu một hình tướng: `/dai-bi`
+2. **Bát Nhã Ba La Mật Đa Tâm Kinh**, 38 câu, kèm chữ Hán và Phạn ngữ: `/tam-kinh`
+
+Thêm một bài mới: tạo file dữ liệu trong `src/data/`, khai báo trong `src/data/index.ts` (mảng `COURSES`),
+viết phần giải nghĩa trong `content/`.
+
 Web tĩnh (Vite + React + TypeScript), không backend, không tài khoản, không theo dõi.
 Đặc tả đầy đủ: [`SPEC.md`](SPEC.md).
 

@@ -9,11 +9,9 @@ import '@fontsource/be-vietnam-pro/600.css';
 import App from './App';
 import { loadHidden } from './lib/hidden';
 import { loadFromSheet } from './lib/remote';
-import { touchVisit } from './lib/progress';
 import './styles.css';
 
 (import.meta.env.VITE_TARGET === 'gas' ? loadFromSheet() : loadHidden()).finally(() => {
-  touchVisit();
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       {import.meta.env.VITE_ROUTER === 'hash' || import.meta.env.VITE_TARGET === 'gas' ? (

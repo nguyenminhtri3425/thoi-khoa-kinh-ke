@@ -3,7 +3,8 @@ import { Link, useParams } from 'react-router-dom';
 import ImageFrame from '../components/ImageFrame';
 import { ContentReviewNotice } from '../components/Notices';
 import Roots from '../components/Roots';
-import { TOTAL, getLine, stageLabel, stageOfLine } from '../data';
+import { getLine, stageLabel, stageOfLine } from '../data';
+import { useCourse } from '../data/course';
 import { loadLineContent } from '../lib/content';
 import { isHidden } from '../lib/hidden';
 import { renderMarkdown } from '../lib/markdown';
@@ -12,13 +13,15 @@ import NotFound from './NotFound';
 export default function LineDetail() {
   const { n: nParam } = useParams();
   const n = Number(nParam);
-  const line = Number.isInteger(n) ? getLine(n) : undefined;
+  const course = useCourse();
+  const { total: TOTAL, base } = course;
+  const line = Number.isInteger(n) ? getLine(course, n) : undefined;
   const [content, setContent] = useState<string | null | undefined>(undefined);
 
   useEffect(() => {
     let alive = true;
     setContent(undefined);
-    if (line) loadLineContent(line.n).then((c) => alive && setContent(c));
+    if (line) loadLineContent(course, line.n).then((c) => alive && setContent(c));
     return () => {
       alive = false;
     };
@@ -29,21 +32,21 @@ export default function LineDetail() {
   const nav = (
     <nav aria-label="Câu trước và câu sau" className="btn-row between">
       {line.n > 1 ? (
-        <Link to={`/cau/${line.n - 1}`} className="btn btn-ghost">
+        <Link to={`${base}/cau/${line.n - 1}`} className="btn btn-ghost">
           ← Câu {line.n - 1}
         </Link>
       ) : (
         <span />
       )}
       {line.n < TOTAL && (
-        <Link to={`/cau/${line.n + 1}`} className="btn btn-ghost">
+        <Link to={`${base}/cau/${line.n + 1}`} className="btn btn-ghost">
           Câu {line.n + 1} →
         </Link>
       )}
     </nav>
   );
 
-  if (isHidden(line.n)) {
+  if (isHidden(course, line.n)) {
     return (
       <div className="narrow stack">
         <h1 className="h2-lg">Câu {line.n} đang tạm ẩn</h1>
@@ -57,14 +60,14 @@ export default function LineDetail() {
     <article className="narrow stack-lg">
       <div className="stack-sm">
         <p className="eyebrow">
-          Câu {line.n} / {TOTAL} · {stageLabel(stageOfLine(line.n))}
+          Câu {line.n} / {TOTAL} · {stageLabel(stageOfLine(course, line.n))}
         </p>
         <h1 className="hv-xl">{line.hanViet}</h1>
       </div>
       <ImageFrame line={line} />
       <dl className="meaning-list panel">
         <div>
-          <dt>Phạn ngữ (bản phục dựng)</dt>
+          <dt>{course.sanskritLabel}</dt>
           <dd lang="sa" className="sanskrit">
             {line.sanskrit}
           </dd>
@@ -74,8 +77,10 @@ export default function LineDetail() {
           <dd>{line.meaning}</dd>
         </div>
         <div>
-          <dt>Hình tướng</dt>
-          <dd>{line.hoaThan}</dd>
+          <dt>{course.extraLabel}</dt>
+          <dd lang={line.han ? 'zh-Hant' : undefined} className={line.han ? 'han-inline' : undefined}>
+            {course.extraOf(line)}
+          </dd>
         </div>
       </dl>
       <ContentReviewNotice />
@@ -92,7 +97,7 @@ export default function LineDetail() {
       <Roots />
 
       <div className="btn-row">
-        <Link to={`/hoc/${line.n}`} className="btn btn-primary">
+        <Link to={`${base}/hoc/${line.n}`} className="btn btn-primary">
           Học câu này
         </Link>
       </div>

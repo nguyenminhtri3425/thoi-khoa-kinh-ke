@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { useCourse } from '../data/course';
 import { CONTACT_EMAIL, CONTENT_REVIEWED, FEEDBACK_URL } from '../config';
 
 export function ContentReviewNotice() {
@@ -22,8 +23,8 @@ export function Disclaimer({ headingLevel = 2 }: { headingLevel?: 2 | 3 }) {
     <section className="disclaimer" aria-labelledby="h-mien-tru">
       <H id="h-mien-tru">Tuyên bố miễn trừ trách nhiệm</H>
       <p>
-        <em>Thời khóa 84 ngày cùng Chú Đại Bi</em> là một dự án cá nhân, phi lợi nhuận, giúp người học hiểu nghĩa và học
-        thuộc Chú Đại Bi. Thời khóa không thuộc, không đại diện và không phát ngôn thay cho Giáo hội Phật giáo Việt Nam
+        <em>Thời khóa kinh kệ</em> (gồm thời khóa Chú Đại Bi và Tâm Kinh) là một dự án cá nhân, phi lợi nhuận, giúp người
+        học hiểu nghĩa và học thuộc kinh chú. Thời khóa không thuộc, không đại diện và không phát ngôn thay cho Giáo hội Phật giáo Việt Nam
         hay bất kỳ tổ chức tôn giáo nào, trừ khi có ghi rõ sự chứng minh của một cơ sở tôn giáo cụ thể.
       </p>
       <p>
@@ -67,22 +68,26 @@ export function Disclaimer({ headingLevel = 2 }: { headingLevel?: 2 | 3 }) {
 }
 
 export function GoDeeper() {
+  const c = useCourse();
+  const read =
+    c.id === 'tam-kinh'
+      ? 'Hãy đọc thêm các kinh Bát Nhã, sách giảng Tâm Kinh của các bậc thầy, và hỏi chư Tăng Ni tại ngôi chùa gần bạn.'
+      : 'Hãy đọc Kinh Đại Bi Tâm Đà La Ni, Phẩm Phổ Môn, và hỏi chư Tăng Ni tại ngôi chùa gần bạn.';
   return (
     <section id="tim-hieu" className="go-deeper" aria-labelledby="h-tim">
       <div>
         <h2 id="h-tim">Muốn hiểu tường tận?</h2>
         <p>
-          Thời khóa này chỉ là cánh cổng. Hãy đọc Kinh Đại Bi Tâm Đà La Ni, Phẩm Phổ Môn, và hỏi chư Tăng Ni tại ngôi
-          chùa gần bạn.
+          Thời khóa này chỉ là cánh cổng. {read}
         </p>
         <p>
-          <Link to="/ve-chu-dai-bi" className="go-deeper-link">
-            Đọc về nguồn gốc và ý nghĩa Chú Đại Bi →
+          <Link to={c.overview.path} className="go-deeper-link">
+            Đọc về nguồn gốc và ý nghĩa {c.name} →
           </Link>
         </p>
       </div>
       <div className="go-deeper-side">
-        <p>Phần giải nghĩa dựa trên các bản phục dựng tiếng Phạn thông dụng, chỉ để học hiểu, không thay lời giảng của người thầy.</p>
+        <p>Phần giải nghĩa dựa trên các bản Phạn, Hán thông dụng, chỉ để học hiểu, không thay lời giảng của người thầy.</p>
         <p>Miễn phí, không quảng cáo, không bán vật phẩm, không hứa hẹn linh ứng.</p>
       </div>
     </section>
