@@ -1,0 +1,5 @@
+{
+  "_ghiChu": "Ẩn nhanh một câu khi cần (theo yêu cầu của cơ quan nhà nước, hoặc khi nội dung cần sửa). Thêm số câu vào 'lines', ví dụ [27, 62]. Không cần build lại: sửa file này trên host là đủ. 'dedications' để dành cho Vườn hồi hướng sau này.",
+  "lines": [],
+  "dedications": []
+}

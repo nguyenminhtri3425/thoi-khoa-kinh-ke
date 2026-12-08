@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+thoi-khoa-84.zip
+dist-gas
+xem-truoc-*.png
+xem-truoc-*.jpg

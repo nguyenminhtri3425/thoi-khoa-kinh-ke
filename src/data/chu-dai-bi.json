@@ -1,0 +1,881 @@
+{
+  "title": "Chú Đại Bi – 84 câu",
+  "notes": [
+    "hanViet: bản phiên âm thông dụng ở chùa Việt; một số nơi viết khác đôi chút (vd 'bạt đà gia').",
+    "sanskrit: bản phục dựng thông dụng (Suzuki, Lokesh Chandra), có chỗ còn tranh luận. Cần một vị thầy chứng minh trước khi ra mắt.",
+    "hoaThan: theo truyền thống tranh 'Đại Bi Tâm Đà La Ni xuất tượng' (truyền thống minh họa về sau, không có trong kinh gốc).",
+    "image, audio: để trống cho tới khi có tranh tự đặt vẽ hoặc có giấy phép, và file đọc mẫu được phép dùng."
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "name": "Quy kính",
+      "from": 1,
+      "to": 17,
+      "desc": "Đảnh lễ Tam Bảo và Quán Thế Âm"
+    },
+    {
+      "id": 2,
+      "name": "Thanh lọc và giác ngộ",
+      "from": 18,
+      "to": 51,
+      "desc": "Gột cấu nhiễm, dứt tam độc, đánh thức tâm"
+    },
+    {
+      "id": 3,
+      "name": "Xưng tụng",
+      "from": 52,
+      "to": 75,
+      "desc": "Các danh hiệu và hình tướng của Bồ Tát"
+    },
+    {
+      "id": 4,
+      "name": "Ấn chứng",
+      "from": 76,
+      "to": 84,
+      "desc": "Quy kính lần nữa, nguyện thành tựu"
+    }
+  ],
+  "lines": [
+    {
+      "n": 1,
+      "stage": 1,
+      "hanViet": "Nam mô hắc ra đát na đa ra dạ da",
+      "sanskrit": "namo ratna-trayāya",
+      "meaning": "Kính lạy Tam Bảo (Phật, Pháp, Tăng)",
+      "hoaThan": "Hành giả cầm chuỗi",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 2,
+      "stage": 1,
+      "hanViet": "Nam mô a rị da",
+      "sanskrit": "nama āryā",
+      "meaning": "Kính lạy bậc Thánh",
+      "hoaThan": "Tay bưng Pháp Luân",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 3,
+      "stage": 1,
+      "hanViet": "Bà lô yết đế thước bát ra da",
+      "sanskrit": "avalokiteśvarāya",
+      "meaning": "Đấng Quán Tự Tại (Quán Thế Âm)",
+      "hoaThan": "Quán Tự Tại trì bát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 4,
+      "stage": 1,
+      "hanViet": "Bồ Đề tát đỏa bà da",
+      "sanskrit": "bodhisattvāya",
+      "meaning": "Bậc Bồ Tát, chúng sinh giác ngộ",
+      "hoaThan": "Bất Không Quyên Sách Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 5,
+      "stage": 1,
+      "hanViet": "Ma ha tát đỏa bà da",
+      "sanskrit": "mahāsattvāya",
+      "meaning": "Bậc Đại Sĩ",
+      "hoaThan": "Hành giả tụng chú",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 6,
+      "stage": 1,
+      "hanViet": "Ma ha ca lô ni ca da",
+      "sanskrit": "mahā-kāruṇikāya",
+      "meaning": "Đấng Đại Bi",
+      "hoaThan": "Mã Minh Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 7,
+      "stage": 1,
+      "hanViet": "Án",
+      "sanskrit": "oṃ",
+      "meaning": "Âm thiêng mở đầu phần chú chính",
+      "hoaThan": "Thần Quỷ Vương chắp tay",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 8,
+      "stage": 1,
+      "hanViet": "Tát bàn ra phạt duệ",
+      "sanskrit": "sarva-bhayeṣu",
+      "meaning": "Trong mọi nỗi sợ hãi",
+      "hoaThan": "Tứ Đại Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 9,
+      "stage": 1,
+      "hanViet": "Số đát na đát tỏa",
+      "sanskrit": "trāṇa-karāya tasya",
+      "meaning": "Ngài là đấng che chở",
+      "hoaThan": "Bộ Lạc Tứ Đại Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 10,
+      "stage": 1,
+      "hanViet": "Nam mô tất kiết lật đỏa y mông a rị da",
+      "sanskrit": "namas-kṛtvā imaṃ āryā",
+      "meaning": "Kính lễ xong, con xin tụng điều này của bậc Thánh",
+      "hoaThan": "Long Thọ Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 11,
+      "stage": 1,
+      "hanViet": "Bà lô kiết đế thất Phật ra lăng đà bà",
+      "sanskrit": "avalokiteśvara-stavaṃ",
+      "meaning": "Bài tán tụng Đức Quán Tự Tại",
+      "hoaThan": "Phật Viên Mãn Lô Xá Na",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 12,
+      "stage": 1,
+      "hanViet": "Nam mô na ra cẩn trì",
+      "sanskrit": "namo nīlakaṇṭha",
+      "meaning": "Kính lạy Đấng Thanh Cảnh (cổ xanh)",
+      "hoaThan": "Phật Tỳ Lô Giá Na",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 13,
+      "stage": 1,
+      "hanViet": "Hê rị ma ha bàn đa sa mế",
+      "sanskrit": "hṛdayaṃ vartayiṣyāmi",
+      "meaning": "Con xin tụng tâm chú của Ngài",
+      "hoaThan": "Dương Đầu Thần Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 14,
+      "stage": 1,
+      "hanViet": "Tát bà a tha đậu du bằng",
+      "sanskrit": "sarvārtha-sādhanaṃ śubhaṃ",
+      "meaning": "Thành tựu mọi lợi ích tốt lành",
+      "hoaThan": "Bồ Tát Cam Lộ Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 15,
+      "stage": 1,
+      "hanViet": "A thệ dựng",
+      "sanskrit": "ajeyaṃ",
+      "meaning": "Không gì thắng nổi",
+      "hoaThan": "Phi Đằng Dạ Xoa Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 16,
+      "stage": 1,
+      "hanViet": "Tát bà tát đa, na ma bà tát đa, na ma bà dà",
+      "sanskrit": "sarva-bhūtānāṃ bhava-mārga",
+      "meaning": "Con đường sống của tất cả chúng sinh",
+      "hoaThan": "Thần Vương Bà Già Bà Đế",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 17,
+      "stage": 1,
+      "hanViet": "Ma phạt đạt đậu",
+      "sanskrit": "viśodhakaṃ",
+      "meaning": "Làm cho thanh tịnh",
+      "hoaThan": "Quân Tra Lợi Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 18,
+      "stage": 2,
+      "hanViet": "Đát điệt tha",
+      "sanskrit": "tadyathā",
+      "meaning": "Liền nói chú rằng",
+      "hoaThan": "A La Hán",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 19,
+      "stage": 2,
+      "hanViet": "Án, a bà lô hê",
+      "sanskrit": "oṃ āloke",
+      "meaning": "Om, hỡi Đấng soi sáng",
+      "hoaThan": "Quan Âm Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 20,
+      "stage": 2,
+      "hanViet": "Lô ca đế",
+      "sanskrit": "āloka-mati",
+      "meaning": "Đấng có trí tuệ sáng soi",
+      "hoaThan": "Đại Phạm Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 21,
+      "stage": 2,
+      "hanViet": "Ca ra đế",
+      "sanskrit": "lokātikrānte",
+      "meaning": "Đấng vượt lên trên thế gian",
+      "hoaThan": "Đế Thần",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 22,
+      "stage": 2,
+      "hanViet": "Di hê rị",
+      "sanskrit": "he hare",
+      "meaning": "Hỡi Đấng cất bỏ khổ não",
+      "hoaThan": "Thiên Thần Ma Hê Đầu La",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 23,
+      "stage": 2,
+      "hanViet": "Ma ha Bồ Đề tát đỏa",
+      "sanskrit": "mahābodhisattva",
+      "meaning": "Hỡi Đại Bồ Tát",
+      "hoaThan": "Quan Âm từ bi vô ngã",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 24,
+      "stage": 2,
+      "hanViet": "Tát bà tát bà",
+      "sanskrit": "smara smara",
+      "meaning": "Xin hãy nhớ đến, xin hãy nhớ đến",
+      "hoaThan": "Bồ Tát Hương Tích",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 25,
+      "stage": 2,
+      "hanViet": "Ma ra ma ra",
+      "sanskrit": "mala mala",
+      "meaning": "Gột sạch cấu uế",
+      "hoaThan": "Bạch Y Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 26,
+      "stage": 2,
+      "hanViet": "Ma hê ma hê rị đà dựng",
+      "sanskrit": "mahi mahi hṛdayaṃ",
+      "meaning": "Tâm lớn lao, tâm đại bi",
+      "hoaThan": "Phật A Di Đà",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 27,
+      "stage": 2,
+      "hanViet": "Cu lô cu lô yết mông",
+      "sanskrit": "kuru kuru karmaṃ",
+      "meaning": "Hãy làm, hãy làm việc lành",
+      "hoaThan": "Bồ Tát Không Thân",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 28,
+      "stage": 2,
+      "hanViet": "Độ lô độ lô phạt xà da đế",
+      "sanskrit": "dhuru dhuru vijayate",
+      "meaning": "Gánh vác, hỡi Đấng chiến thắng",
+      "hoaThan": "Bồ Tát Nghiêm Tuấn",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 29,
+      "stage": 2,
+      "hanViet": "Ma ha phạt xà da đế",
+      "sanskrit": "mahā-vijayate",
+      "meaning": "Hỡi Đấng đại chiến thắng (thắng phiền não)",
+      "hoaThan": "Đại Lực Thiên Tướng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 30,
+      "stage": 2,
+      "hanViet": "Đà ra đà ra",
+      "sanskrit": "dhara dhara",
+      "meaning": "Giữ gìn, giữ gìn",
+      "hoaThan": "Trượng phu tu khổ hạnh",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 31,
+      "stage": 2,
+      "hanViet": "Địa rị ni",
+      "sanskrit": "dharaṇī",
+      "meaning": "Đấng trì giữ",
+      "hoaThan": "Sư Tử Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 32,
+      "stage": 2,
+      "hanViet": "Thất Phật ra da",
+      "sanskrit": "īśvarāya",
+      "meaning": "Đấng Tự Tại",
+      "hoaThan": "Bồ Tát Thích Lịch",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 33,
+      "stage": 2,
+      "hanViet": "Giá ra giá ra",
+      "sanskrit": "cala cala",
+      "meaning": "Xin hãy chuyển động, hãy tiến lên",
+      "hoaThan": "Bồ Tát Tồi Toái",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 34,
+      "stage": 2,
+      "hanViet": "Mạ mạ phạt ma ra",
+      "sanskrit": "mama vimala",
+      "meaning": "Cho con được thanh tịnh, không vết nhơ",
+      "hoaThan": "Đại Hàng Ma Kim Cang",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 35,
+      "stage": 2,
+      "hanViet": "Mục đế lệ",
+      "sanskrit": "mukti",
+      "meaning": "Cho con được giải thoát",
+      "hoaThan": "Chư Phật, Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 36,
+      "stage": 2,
+      "hanViet": "Y hê di hê",
+      "sanskrit": "ehi ehi",
+      "meaning": "Xin hãy đến, xin hãy đến",
+      "hoaThan": "Ma Hê Thủ La Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 37,
+      "stage": 2,
+      "hanViet": "Thất na thất na",
+      "sanskrit": "chinda chinda",
+      "meaning": "Chặt đứt, chặt đứt",
+      "hoaThan": "Ca Na Ma Tướng Thiên Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 38,
+      "stage": 2,
+      "hanViet": "A ra sâm Phật ra xá lợi",
+      "sanskrit": "ārṣaṃ pracali",
+      "meaning": "Lay tận gốc lòng tham ái",
+      "hoaThan": "Tay cầm khiên, cung tên",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 39,
+      "stage": 2,
+      "hanViet": "Phạt sa phạt sâm",
+      "sanskrit": "viṣa viṣaṃ",
+      "meaning": "Chất độc (tham, sân, si)",
+      "hoaThan": "Kim Khôi Đại Tướng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 40,
+      "stage": 2,
+      "hanViet": "Phật ra xá da",
+      "sanskrit": "praśaya",
+      "meaning": "Xin dập tắt",
+      "hoaThan": "Phật A Di Đà",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 41,
+      "stage": 2,
+      "hanViet": "Hô lô hô lô ma ra",
+      "sanskrit": "hulu hulu mala",
+      "meaning": "Mau lên, trừ sạch cấu uế",
+      "hoaThan": "Bát Bộ Thần Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 42,
+      "stage": 2,
+      "hanViet": "Hô lô hô lô hê rị",
+      "sanskrit": "hulu hulu hrīḥ",
+      "meaning": "Mau lên, hỡi Quán Âm",
+      "hoaThan": "Tứ Tý Tôn Thiên",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 43,
+      "stage": 2,
+      "hanViet": "Ta ra ta ra",
+      "sanskrit": "sara sara",
+      "meaning": "Tuôn chảy, tuôn chảy",
+      "hoaThan": "Quan Âm Phổ Đà Sơn",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 44,
+      "stage": 2,
+      "hanViet": "Tất rị tất rị",
+      "sanskrit": "siri siri",
+      "meaning": "Cát tường, cát tường",
+      "hoaThan": "Quan Âm cầm cành dương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 45,
+      "stage": 2,
+      "hanViet": "Tô rô tô rô",
+      "sanskrit": "suru suru",
+      "meaning": "Cam lồ tuôn rưới",
+      "hoaThan": "Quan Âm hóa lá cây rụng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 46,
+      "stage": 2,
+      "hanViet": "Bồ Đề dạ, Bồ Đề dạ",
+      "sanskrit": "bodhiya bodhiya",
+      "meaning": "Giác ngộ, giác ngộ (tự giác)",
+      "hoaThan": "Diện mạo từ bi, trẻ thơ",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 47,
+      "stage": 2,
+      "hanViet": "Bồ đà dạ, bồ đà dạ",
+      "sanskrit": "bodhaya bodhaya",
+      "meaning": "Xin đánh thức chúng sinh (giác tha)",
+      "hoaThan": "A Nan tôn giả",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 48,
+      "stage": 2,
+      "hanViet": "Di đế rị dạ",
+      "sanskrit": "maitriya",
+      "meaning": "Hỡi Đấng có lòng từ",
+      "hoaThan": "Di Lặc Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 49,
+      "stage": 2,
+      "hanViet": "Na ra cẩn trì",
+      "sanskrit": "nīlakaṇṭha",
+      "meaning": "Hỡi Đấng Thanh Cảnh",
+      "hoaThan": "Địa Tạng Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 50,
+      "stage": 2,
+      "hanViet": "Địa rị sắc ni na",
+      "sanskrit": "dhṛṣṇina",
+      "meaning": "Đấng dũng mãnh, không sợ hãi",
+      "hoaThan": "Bồ Tát Bảo Tràng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 51,
+      "stage": 2,
+      "hanViet": "Ba dạ ma na",
+      "sanskrit": "prahlādaya manaḥ",
+      "meaning": "Làm cho tâm được hoan hỷ",
+      "hoaThan": "Bảo Kim Quang Tràng Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 52,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Ba đầu Viên Tịch",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 53,
+      "stage": 3,
+      "hanViet": "Tất đà dạ",
+      "sanskrit": "siddhāya",
+      "meaning": "Kính dâng Đấng đã thành tựu",
+      "hoaThan": "Tôn giả Xá Lợi Phất",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 54,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Bồ Tát Hằng Hà Sa",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 55,
+      "stage": 3,
+      "hanViet": "Ma ha tất đà dạ",
+      "sanskrit": "mahā-siddhāya",
+      "meaning": "Kính dâng Đấng đại thành tựu",
+      "hoaThan": "Bồ Tát Phóng Quang",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 56,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả Mục Kiền Liên",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 57,
+      "stage": 3,
+      "hanViet": "Tất đà du nghệ",
+      "sanskrit": "siddha-yoge",
+      "meaning": "Đấng thành tựu du già (thiền định)",
+      "hoaThan": "Chư Thiên, Bồ Tát Cực Lạc",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 58,
+      "stage": 3,
+      "hanViet": "Thất bàn ra dạ",
+      "sanskrit": "īśvarāya",
+      "meaning": "Đấng Tự Tại",
+      "hoaThan": "Thiên Nữ Tự Tại Viên Mãn",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 59,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả A Xà Na",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 60,
+      "stage": 3,
+      "hanViet": "Na ra cẩn trì",
+      "sanskrit": "nīlakaṇṭhāya",
+      "meaning": "Kính dâng Đấng Thanh Cảnh",
+      "hoaThan": "Bồ Tát Sơn Hải Huệ",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 61,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả Chiên Đà La",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 62,
+      "stage": 3,
+      "hanViet": "Ma ra na ra",
+      "sanskrit": "varāha-mukhāya (có bản: māra-nara)",
+      "meaning": "Đấng mặt heo rừng; bản khác: Đấng hàng phục ma",
+      "hoaThan": "Bồ Tát Bảo Ấn Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 63,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả Câu Hy La",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 64,
+      "stage": 3,
+      "hanViet": "Tất ra tăng a mục khê da",
+      "sanskrit": "siṃha-mukhāya",
+      "meaning": "Kính dâng Đấng mặt sư tử",
+      "hoaThan": "Bồ Tát Dược Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 65,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Viên Mãn Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 66,
+      "stage": 3,
+      "hanViet": "Ta bà ma ha a tất đà dạ",
+      "sanskrit": "sarva-mahā-asiddhāya",
+      "meaning": "Đấng thành tựu mọi điều lớn lao",
+      "hoaThan": "Dược Thượng Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 67,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả Xá Lợi Phất",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 68,
+      "stage": 3,
+      "hanViet": "Giả kiết ra a tất đà dạ",
+      "sanskrit": "cakra-hastāya",
+      "meaning": "Đấng tay cầm bánh xe pháp",
+      "hoaThan": "Thần Hổ",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 69,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Chư Thiên Ma Vương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 70,
+      "stage": 3,
+      "hanViet": "Ba đà ma kiết tất đà dạ",
+      "sanskrit": "padma-hastāya",
+      "meaning": "Đấng tay cầm hoa sen",
+      "hoaThan": "Linh Hương Thiên Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 71,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tán Hoa Thiên Bồ Tát",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 72,
+      "stage": 3,
+      "hanViet": "Na ra cẩn trì bàn đà ra dạ",
+      "sanskrit": "nīlakaṇṭha-vyāghrāya",
+      "meaning": "Đấng Thanh Cảnh oai hùng như hổ",
+      "hoaThan": "Tôn giả Phú Lâu Na",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 73,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Bồ Tát Đà La Ni Từ",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 74,
+      "stage": 3,
+      "hanViet": "Ma bà lợi thắng kiết ra dạ",
+      "sanskrit": "mahā-bali-śaṅkarāya",
+      "meaning": "Đấng đại lực, ban an lành",
+      "hoaThan": "Bồ Tát Tam Ma Thiền Na",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 75,
+      "stage": 3,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Tôn giả Đại Ca Diếp",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 76,
+      "stage": 4,
+      "hanViet": "Nam mô hắc ra đát na đa ra dạ da",
+      "sanskrit": "namo ratna-trayāya",
+      "meaning": "Kính lạy Tam Bảo",
+      "hoaThan": "Bồ Tát Hư Không Tạng",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 77,
+      "stage": 4,
+      "hanViet": "Nam mô a rị da",
+      "sanskrit": "nama āryā",
+      "meaning": "Kính lạy bậc Thánh",
+      "hoaThan": "Bồ Tát Phổ Hiền",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 78,
+      "stage": 4,
+      "hanViet": "Bà lô kiết đế",
+      "sanskrit": "avalokite-",
+      "meaning": "Quán Tự Tại (nửa đầu)",
+      "hoaThan": "Bồ Tát Văn Thù",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 79,
+      "stage": 4,
+      "hanViet": "Thước bàn ra dạ",
+      "sanskrit": "-śvarāya",
+      "meaning": "Đấng Tự Tại (nửa sau)",
+      "hoaThan": "Hoa sen ngàn cánh",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 80,
+      "stage": 4,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Thành tựu, cát tường, nguyện được như vậy",
+      "hoaThan": "Buông thõng hai tay",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 81,
+      "stage": 4,
+      "hanViet": "Án, tất điện đô",
+      "sanskrit": "oṃ siddhyantu",
+      "meaning": "Om, nguyện được thành tựu",
+      "hoaThan": "Mở hai bàn tay",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 82,
+      "stage": 4,
+      "hanViet": "Mạn đa ra",
+      "sanskrit": "mantra",
+      "meaning": "Thần chú này",
+      "hoaThan": "Tay cầm Đâu La Miên",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 83,
+      "stage": 4,
+      "hanViet": "Bạt đà dạ",
+      "sanskrit": "padāya",
+      "meaning": "Từng câu, từng chữ",
+      "hoaThan": "Tay bưng bát hương",
+      "image": null,
+      "audio": null
+    },
+    {
+      "n": 84,
+      "stage": 4,
+      "hanViet": "Ta bà ha",
+      "sanskrit": "svāhā",
+      "meaning": "Viên mãn, cát tường",
+      "hoaThan": "Tay cầm tràng phan",
+      "image": null,
+      "audio": null
+    }
+  ]
+}
