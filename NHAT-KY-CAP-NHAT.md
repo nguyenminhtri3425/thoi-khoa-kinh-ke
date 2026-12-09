@@ -17,6 +17,11 @@ Ghi theo tuần, tuần mới nhất ở trên cùng. Mỗi lần sửa trang th
 
 ## Tuần 50 · 07/12 – 13/12/2026
 
+### 09/12 (chiều)
+- **Sửa lỗi thẻ đè lên nhau** ở trang chọn bài: thẻ "2 Tâm Kinh" che mất chữ của thẻ "1 Chú Đại Bi". Giờ các thẻ cách xa hơn, thẻ đang chọn luôn nằm trên, thẻ còn lại không còn trong suốt.
+- Trên điện thoại thẻ nhỏ lại một chút để không bị cắt mép.
+- Tải lên Drive `index.html` bản 09/12 chiều. Bản 09/12 sáng đổi tên thành "bản cũ".
+
 ### 09/12
 - Thêm file nhật ký này, lưu ở repo và thư mục Drive.
 - Tải lên Drive `index.html` bản 08/12 (có trang chọn bài kiểu thẻ quanh chữ Om). Bản trước đổi tên thành "bản cũ".
@@ -42,7 +47,8 @@ Ghi theo tuần, tuần mới nhất ở trên cùng. Mỗi lần sửa trang th
 
 | File | Trạng thái |
 |---|---|
-| `index.html` (09/12, Chú Đại Bi + Tâm Kinh, trang chọn bài kiểu thẻ) | **Dùng file này** |
+| `index.html` (09/12 chiều, đã sửa lỗi thẻ đè nhau) | **Dùng file này** |
+| `index (bản cũ 09-12 sáng, thẻ bị đè).html` | Bản cũ, có thể xóa |
 | `index (bản cũ 08-12, trang chọn bài cũ).html` | Bản cũ, có thể xóa |
 | `index (bản cũ, chỉ Chú Đại Bi).html` | Bản cũ, có thể xóa |
 | `Code.js` | Chưa đổi từ 08/12 |
@@ -55,4 +61,4 @@ Ghi theo tuần, tuần mới nhất ở trên cùng. Mỗi lần sửa trang th
 - Nhờ chư Tăng Ni xem lại nội dung Tâm Kinh (chia câu, nghĩa, lời bàn) và hình tướng 8 tranh Chú Đại Bi.
 - Gửi tên và lời giới thiệu cho thẻ "Người thực hiện" (nếu muốn).
 - Thêm tranh cho Chú Đại Bi khi có credit lại (sau 24/12).
-- Dời nút "Nhạc nền" để không đè lên thẻ trên điện thoại.
+- Dời nút "Nhạc nền" để không đè lên nội dung trên điện thoại.
